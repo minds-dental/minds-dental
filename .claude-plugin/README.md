@@ -1,6 +1,10 @@
 # Minds.Dental
 
-Go-to-market and leadership methods for dental technology, by Roddy MacLeod of [Minds.Dental](https://minds.dental). Built from more than 20 years in digital dentistry, including leading CEREC in North America at Sirona.
+Go-to-market and leadership methods for dental technology, by Roddy MacLeod of [Minds.Dental](https://minds.dental).
+
+## About the author
+
+Roddy MacLeod has more than 20 years in digital dentistry. He led the CEREC business in North America, then ran the global CAD/CAM business unit at Sirona (later Dentsply Sirona). Since 2017 he has advised more than six dental companies on adoption and product strategy. The methods in this plugin come from that work and have been tested across those companies.
 
 ## What it does
 
