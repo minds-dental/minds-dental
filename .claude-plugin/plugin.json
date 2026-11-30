@@ -1,0 +1,15 @@
+{
+  "name": "minds-dental",
+  "displayName": "Minds.Dental",
+  "description": "Dental go-to-market and leadership methods by Roddy MacLeod (Minds.Dental). First skill: the CIFI Objection Framework, on why dentists don't buy, adopt or use new technology, and what to do about it.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Minds.Dental",
+    "email": "roddy@minds.dental",
+    "url": "https://minds.dental"
+  },
+  "homepage": "https://minds.dental/cifi",
+  "repository": "https://github.com/minds-dental/minds-dental",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": ["dental", "dentistry", "go-to-market", "marketing", "sales", "adoption", "CAD/CAM", "3D printing", "intraoral scanner"]
+}
