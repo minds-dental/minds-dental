@@ -4,7 +4,7 @@ Go-to-market and leadership methods for dental technology, by Roddy MacLeod of [
 
 ## About the author
 
-Roddy MacLeod has more than 20 years in digital dentistry. He led the CEREC business in North America, then ran the global CAD/CAM business unit at Sirona (later Dentsply Sirona). Since 2017 he has advised more than six dental companies on adoption and product strategy. The methods in this plugin come from that work and have been tested across those companies.
+Roddy MacLeod has nearly 30 years in dental technology. He led the CEREC business in North America, then ran the global CAD/CAM business unit at Sirona (later Dentsply Sirona). Since 2019 he has advised more than six dental companies on adoption and product strategy. The methods in this plugin come from that work and have been tested across those companies.
 
 ## What it does
 
